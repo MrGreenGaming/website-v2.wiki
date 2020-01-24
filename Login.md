@@ -16,6 +16,16 @@
   * **appId**: API app ID
   * **appSecret**: API app secret
 
+* **Request Body Example**
+```JSON
+{
+    "user": EMAIL/USERNAME,
+    "password": PASSWORD,
+    "appId": APPID,
+    "appSecret": APPSECRET
+}
+```
+
 * **Success Response:**
   * **Code:** 200 <br />
     **Content:** 
