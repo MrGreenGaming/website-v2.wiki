@@ -1,4 +1,4 @@
-**User login**
+# Account/Details
 ----
   User login. Returns user info.
 
