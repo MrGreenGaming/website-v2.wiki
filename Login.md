@@ -3,11 +3,9 @@
   User login. Returns user info.
 
 * **URL**
-
-  https://mrgreengaming.com/api/account/login
+  <br>/api/account/login
 
 * **Method:**
-  
   POST
   
 * **Data Params**
