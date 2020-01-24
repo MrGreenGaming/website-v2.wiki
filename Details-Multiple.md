@@ -3,7 +3,7 @@
   Get multiple user details in one POST
 
 * **URL**
-  https://mrgreengaming.com/api/account/details-multiple
+  <br>/api/account/details-multiple
 
 * **Method:**
   POST
