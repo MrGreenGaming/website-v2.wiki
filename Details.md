@@ -4,7 +4,7 @@
 
 * **URL**
 
-  https://mrgreengaming.com/api/account/details
+  <br>/api/account/details
 
 * **Method:**
   
