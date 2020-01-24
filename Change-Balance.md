@@ -3,7 +3,7 @@
   Change user's GreenCoins balance
 
 * **URL**
-  /api/users/**userId**/coins/changeBalance
+  <br>/api/users/**userId**/coins/changeBalance
 
 * **Method:**
   POST
