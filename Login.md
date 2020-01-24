@@ -27,7 +27,7 @@
 * **Success Response:**
   * **Code:** 200 <br />
     **Content:** 
-```
+```JSON
 {
     "userId": 10262,
     "user": "AfuSensi",
