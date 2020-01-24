@@ -1,6 +1,6 @@
 # Account/Details
 ----
-  User login. Returns user info.
+  Get user account info
 
 * **URL**
   <br>/api/account/details
