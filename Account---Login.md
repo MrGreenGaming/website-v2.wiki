@@ -1,4 +1,3 @@
-**User login**
 ----
   User login. Returns user info.
 
