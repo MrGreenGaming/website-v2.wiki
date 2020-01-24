@@ -3,11 +3,9 @@
   User login. Returns user info.
 
 * **URL**
-
   <br>/api/account/details
 
 * **Method:**
-  
   POST
   
 * **Data Params**
