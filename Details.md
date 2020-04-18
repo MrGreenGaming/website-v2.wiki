@@ -1,4 +1,5 @@
 # Account/Details
+[Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/account.js#L304-L351)
 ----
   Get user account info
 
