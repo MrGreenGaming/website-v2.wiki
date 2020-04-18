@@ -1,4 +1,5 @@
 # Account/Login
+[Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/account.js#L242-L302)
 ----
   User login. Returns user info.
 
