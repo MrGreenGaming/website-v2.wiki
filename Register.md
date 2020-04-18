@@ -1,4 +1,5 @@
 # Account/Register
+[Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/account.js#L68-L240https://github.com/MrGreenGaming/website-v2/blob/master/api/account/account.js#L68-L240)
 ----
   Register new member. Returns user info.
 
