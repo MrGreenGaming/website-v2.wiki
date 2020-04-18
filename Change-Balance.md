@@ -1,4 +1,5 @@
 # Users/Change Balance
+[Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/users.js#L113-L163)
 ----
   Change user's GreenCoins balance
 
