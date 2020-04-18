@@ -1,4 +1,4 @@
-# Users/Change Balance
+# Users/Submit Transaction
 [Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/users.js#L165-L216)
 ----
   Submit transaction to user's GreenCoins balance. Validates if user has sufficient funds.
