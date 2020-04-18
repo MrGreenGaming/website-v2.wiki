@@ -77,5 +77,69 @@
     * **vip**: UNIX timestamp of VIP expiry date, or false if user is not VIP
     * **banned**: true if user is banned on the forums, false otherwise
 
-
-
+***
+  * **Possible Error Returns:**
+```JSON
+[
+   {
+      "error":2,
+      "errorMessage":"Invalid Password"
+   },
+   {
+      "error":3,
+      "errorMessage":"Password must contain lower case letter"
+   },
+   {
+      "error":4,
+      "errorMessage":"Password must contain upper case letter"
+   },
+   {
+      "error":5,
+      "errorMessage":"Password must contain number or special character"
+   },
+   {
+      "error":6,
+      "errorMessage":"Invalid Username"
+   },
+   {
+      "error":7,
+      "errorMessage":"Username can not contain whitespaces"
+   },
+   {
+      "error":8,
+      "errorMessage":"Username can only contain numbers, letter and _"
+   },
+   {
+      "error":9,
+      "errorMessage":"Email is not valid"
+   },
+   {
+      "error":10,
+      "errorMessage":"IP address is not valid"
+   },
+   {
+      "error":11,
+      "errorMessage":"The username provided is already in use"
+   },
+   {
+      "error":12,
+      "errorMessage":"The email address provided is already in use"
+   },
+   {
+      "error":13,
+      "errorMessage":"`Something went wrong. Error: ${err.response.data.errorCode || 'N/A'} - ${err.response.data.errorMessage || 'N/A'}`"
+   },
+   {
+      "error":14,
+      "errorMessage":"`Something went wrong while registering new member.`"
+   },
+   {
+      "error":15,
+      "errorMessage":"`User ${createMemberRes.data.id} registered successfully, but could not fetch details.`"
+   },
+   {
+      "error":16,
+      "errorMessage":"`User ${createMemberRes.data.id} registered successfully, but could not fetch details.`"
+   }
+]
+```
