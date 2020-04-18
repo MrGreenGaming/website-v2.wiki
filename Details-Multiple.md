@@ -1,4 +1,5 @@
 # Account/Details Multiple
+[Source](https://github.com/MrGreenGaming/website-v2/blob/master/api/account/account.js#L353-L413)
 ----
   Get multiple user details in one POST
 
